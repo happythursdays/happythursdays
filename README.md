@@ -44,9 +44,9 @@ Hi! I'm Jamie, a data analyst from the Philippines. I like taking messy numbers 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://palengke-price-tracker.streamlit.app"><img src="./assets/projects/palengke-price-tracker.webp" alt="Palengke Price Tracker overview page" /></a>
-      <p><b><a href="https://palengke-price-tracker.streamlit.app">Palengke Price Tracker</a></b><br />
-      What a palengke basket costs this week: Metro Manila market prices from 167 DA Bantay Presyo reports since August 2023. <i>Streamlit, pandas</i></p>
+      <a href="https://github.com/happythursdays/palengke-price-tracker"><img src="./assets/projects/palengke-price-tracker.webp" alt="Palengke Price Tracker overview page" /></a>
+      <p><b><a href="https://github.com/happythursdays/palengke-price-tracker">Palengke Price Tracker</a></b><br />
+      What a palengke basket costs this week: Metro Manila market prices from 167 DA Bantay Presyo reports since August 2023. <i>Streamlit, pandas</i> · <a href="https://palengke-price-tracker.streamlit.app">Live app</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/happythursdays/grammy-dashboard"><img src="./assets/projects/grammy-dashboard.webp" alt="Grammy Awards dashboard, Who wins page" /></a>
